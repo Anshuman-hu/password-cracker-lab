@@ -1,0 +1,9 @@
+# Core modules (hash_cracker.py, strength_estimator.py) and cli_app.py
+# use only the Python standard library - no install needed for those.
+
+# Needed only for gui_app.py (desktop GUI):
+customtkinter==6.0.0
+
+# Needed only for app.py (web UI) - optional, skip if you only want
+# the CLI or desktop GUI:
+streamlit==1.40.1
